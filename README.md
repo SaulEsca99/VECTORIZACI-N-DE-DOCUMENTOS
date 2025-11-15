@@ -2,7 +2,6 @@
 ## Tecnologías de Lenguaje Natural
 
 **Autor:** Escamilla Lazcano Saúl
-**Grupo:** 5BV1
 **Carrera:** Ingeniería En Inteligencia Artificial
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
